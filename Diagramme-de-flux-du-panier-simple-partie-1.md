@@ -1,0 +1,1 @@
+![Diagramme de flux panier simple](https://i.imgur.com/sy2tOOA.png)
