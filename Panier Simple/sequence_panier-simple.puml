@@ -1,0 +1,67 @@
+@startuml Generique
+
+'skinparam backgroundColor transparent
+
+Actor "Utilisateur" as U
+participant "Vue" as V
+participant "Index/Controlleur" as C
+participant "Modèle" as M
+database "Base de données" as DB
+
+U -> V : Clique sur "louer ce snow"
+Activate V
+
+V -> C : Code du snow et\naction "snowLeasingRequest" en GET
+activate C
+
+C -> M : Code du snow
+activate M
+
+note left
+    Snows - Panier
+    Version : 06.05.2019
+    Yannick Baudraz
+    Alexandre Fontes
+    Mauro Santos
+end note
+
+M -> DB : Demande des infos du snow\n(Code, Marque, Modèle, Longueur, Prix, Quantité)
+activate DB
+
+DB -> M : Résultat de la requête
+destroy DB
+
+'V -> C : Code du snow en GET,\nqantité et nombre de jours en POST
+
+M -> C : Tableau avec les données du snow
+deactivate M
+
+C -> V : Dirige vers la bonne page avec les données
+deactivate C
+
+V -> U : Affichage la page dans le navigateur
+
+U -> V : Choisi la quantité et le nombre de jours\net clique sur "Mettre dans le panier"
+
+V -> C : Code du snow et\naction "updateCartRequest" en GET,\nquantité demandée, en stock\net nombre de jours en POST
+activate C
+
+C -> M : Code du snow, quantité demandée, en stock,\net nombre de jours en paramètres
+activate M
+
+M -> C : Retourne la date du jour au format ("dd-mm-yy")\nsi la vérification a marché
+deactivate M
+
+C -> V : Redirige sur la page du panier
+deactivate C
+
+U -> V : Clique sur "Louer encore"
+
+V -> C : Action "displaySnows"
+activate C
+
+C -> V : Redirige vers la page des snows
+deactivate C
+
+
+@enduml
