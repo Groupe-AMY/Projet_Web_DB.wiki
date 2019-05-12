@@ -1,4 +1,4 @@
-@startuml Generique
+@startuml Panier-Simple_Sequence
 
 'skinparam backgroundColor transparent
 
