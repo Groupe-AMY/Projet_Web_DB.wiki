@@ -1,0 +1,35 @@
+@startuml Panier-Simple_Sequence
+
+Actor "Utilisateur" as U
+participant "Vue" as V
+participant "Index/Controlleur" as C
+participant "Modèle" as M
+
+U -> V : Clique sur "changer"
+activate V
+
+V -> C : Code du snow, index de l'update\naction "updateCartRequeste" en GET\nQuantité et nombre de jours en POST
+activate C
+
+note left
+    Snows - Changer une location dans le panier
+    Version : 15.05.2019
+    Yannick Baudraz
+    Alexandre Fontes
+    Mauro Santos
+end note
+
+ref over C : updateCartRequest()
+C -> M : Panier, code du snow, quantité à\najouter, nombre de jours de location,\net index de la location
+activate M
+
+ref over M : changeLocation()
+M -> C : Panier
+deactivate M
+
+C -> V : Dirige vers la page du panier
+deactivate C
+
+V -> U : Afficher le panier dans le navigateur
+
+@enduml

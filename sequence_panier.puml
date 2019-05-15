@@ -1,11 +1,10 @@
 @startuml Panier-Simple_Sequence
 
-'skinparam backgroundColor transparent
-
 Actor "Utilisateur" as U
 participant "Vue" as V
 participant "Index/Controlleur" as C
 participant "Modèle" as M
+database "Database" as DB
 
 U -> V : Clique sur "louer ce snow"
 activate V
@@ -14,7 +13,7 @@ V -> C : Code du snow et\naction "snowLeasingRequest" en GET
 activate C
 
 ref over C : snowLeasingRequest()
-C -> M : Code du snow
+C -> M : Panier, code du snow, quantité à\najouter et nombre de jours de location
 activate M
 
 note left
@@ -40,11 +39,18 @@ V -> C : Code du snow et\naction "updateCartRequest" en GET,\nquantité demandé
 activate C
 
 ref over C : updateCartRequest()
-C -> M : Code du snow, quantité demandée, en stock,\net nombre de jours en paramètres
+C -> M : Panier, code du snow, quantité à\najouter et nombre de jours de location
 activate M
 
 ref over M : updateCart()
-M -> C : Retourne la date du jour au format ("dd-mm-yy")\nsi la vérification a marché
+ref over M : verifyQuantity()
+M -> DB : Requête
+activate DB
+
+DB -> M : Résultat de la requête
+destroy DB
+
+M -> C : Retourne le panier\nsi la vérification a marché
 deactivate M
 
 C -> V : Redirige sur la page du panier
@@ -58,6 +64,5 @@ activate C
 ref over C : displayCart()
 C -> V : Redirige vers la page des snows
 deactivate C
-
 
 @enduml
