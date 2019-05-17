@@ -1,9 +1,8 @@
-Se connecter à l'instance en ssh.
+1. Se connecter à l'instance en ssh.
 
-Se rendre dans l'application :
-    
-    cd /var/www/html
+1. Se rendre dans l'application :
 
-Mettre à jour le site depuis git :
+         cd /var/www/html
+1. Mettre à jour le site depuis git :
 
-    git pull
+         git pull
