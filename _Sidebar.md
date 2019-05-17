@@ -11,5 +11,5 @@
 * [Diagramme de flux partie 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-du-panier-simple-partie-2)
 ### Changer une location
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-séquence-panier-(changer))
-### Sprint retrospective
+## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
