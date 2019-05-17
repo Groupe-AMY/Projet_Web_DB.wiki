@@ -2,7 +2,7 @@
 ## Timing
 Nous avons réussit à terminer, vérifier et envoyer le code avant la date limite.
 ## Organisation
-Grâce aux diagrammes de séquence et dialogue entre nous, l'équipe a réussit à s'organiser pour que chacun des membres de l'équipe sachent quoi faire.
+Grâce aux diagrammes de séquence et au dialogue entre nous, l'équipe a réussit à s'organiser pour que chacun des membres de l'équipe sachent quoi faire.
 
 # Améliorations
 ## Git
