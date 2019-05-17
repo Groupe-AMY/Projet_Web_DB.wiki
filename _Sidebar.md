@@ -12,3 +12,5 @@
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-séquence-panier-(changer))
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
+## Support
+* [Mettre à jour le code sur l'instance](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mettre-à-jour-le-code-sur-l'instance)
