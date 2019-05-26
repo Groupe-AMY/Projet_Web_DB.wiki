@@ -6,11 +6,16 @@
 ### Général
 * [Diagramme de flux updateCart()](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/updateCart)
 * [Diagramme de flux cas particuliers](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-du-panier-cas-particulier)
-### Ajouter une location
+### Ajouter un élément
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence-du-panier)
-### Changer une location
+### Changer un élément
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-séquence-panier-(changer))
+## Location
 ### Location simple
+#### Finaliser une location
+* [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_finaliser-une-location)
+#### Afficher les locations
+* [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_afficher-les-locations)
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 ## Support
