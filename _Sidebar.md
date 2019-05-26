@@ -14,4 +14,6 @@
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 ## Support
+* [Modèle conceptuel de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-conceptuel-de-donn%C3%A9es)
+* [Modèle logique de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-logique-de-donn%C3%A9es)
 * [Mettre à jour le code sur l'instance](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mettre-à-jour-le-code-sur-l'instance)
