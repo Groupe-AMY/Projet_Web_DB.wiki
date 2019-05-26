@@ -1,0 +1,46 @@
+@startuml Location - Finalisaer une location
+
+Actor "Utilisateur" as U
+participant "Vue" as V
+participant "Index/Controlleur" as C
+participant "Modèle" as M
+database "Database" as DB
+
+U -> V : Clique sur "Finaliser la locaiton"
+activate V
+
+V -> C : GET qui contient l'action "fixRent",\nPOST qui contient "validateRent"
+activate C
+
+note left
+    Snows - Location simple : Finaliser une location
+    Version : 20.05.2019
+    Yannick Baudraz
+    Alexandre Fontes
+    Mauro Santos
+end note
+
+ref over C : displayRent()
+C -> M : le panier, email de l'utilisateur
+activate M
+
+ref over M : saveRent()
+M -> DB : Inscrire clé de l'utilisateur, dâte de début\nde location dans la table "rents" et\nclé du snow, de la location, qté du snow,\njours de locations dans la table "rent_details"
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+ref over M : getOneRent()
+M -> DB : Demande N° de location. code du snow,\nmarque du snow, Modèle du snow,\nPrix du snow, Quantité de la location\nDate de début de la location
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+M -> C : La location
+deactivate M
+
+C -> V : Dirige vers la page "Vos locations"
+deactivate C
+
+V -> U : Afficher la dernière\nlocation de l'utilisateur connecté
+
+@enduml
