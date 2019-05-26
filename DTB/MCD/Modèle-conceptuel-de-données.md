@@ -5,6 +5,6 @@
 * Une location peut posséder 1 à plusieurs snows.
 * Un snow peut être posséder par 0 à plusieurs locations. Un snow peut être dans plusieurs locations en même temps. La façon de le gérer sera montrée dans le MLD.
 
-![Sequence diagram panier](/DTB/MCD/MCD-main.png)
+![MCD main](https://i.imgur.com/tXtZRrJ.png)
 
-![Sequence diagram panier](/DTB/MCD/MCD-snows.png)
+![MCD draw.io](https://i.imgur.com/Y48BCTh.png)
