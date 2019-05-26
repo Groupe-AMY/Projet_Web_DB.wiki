@@ -6,7 +6,7 @@
 
 ## Tables déjà présentes
 
-Les tables déjà présentes dans la base de données n'ont èas été modifiées.
+Les tables déjà présentes dans la base de données n'ont pas été modifiées.
 
 ## Table ***rents***
 
@@ -20,7 +20,7 @@ Attributs :
 
 La création de la nouvelle table ***rents*** oblige à créer une table intermédiaire que nous avons nommée ***rent_details***.
 
-Etant donné qu'une location peut contenir plusieurs fois le même snowboard nous ne pouvions pas nous contenter d'avoir une clé primaire composée de seulement l'id de la location et l'id du snow. Car pour identifier une ligne d'une location il nous faut aussi le nombre de jours. Nous aurons donc une clé primare composée de 3 champs.
+Etant donné qu'une location peut contenir plusieurs fois le même snowboard nous ne pouvions pas nous contenter d'avoir une clé primaire composée de seulement l'id de la location et l'id du snow. Car pour identifier une ligne d'une location il nous faut aussi le nombre de jours. Nous aurons donc une clé primaire composée de 3 champs.
 
 Attributs :
 
