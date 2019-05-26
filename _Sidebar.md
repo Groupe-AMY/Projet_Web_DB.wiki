@@ -10,6 +10,7 @@
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence-du-panier)
 ### Changer une location
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-séquence-panier-(changer))
+### Location simple
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 ## Support
