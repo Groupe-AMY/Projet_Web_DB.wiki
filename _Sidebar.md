@@ -12,6 +12,7 @@
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-séquence-panier-(changer))
 ## Location
 ### Location simple
+* [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Rent.php)
 #### Finaliser une location
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_finaliser-une-location)
 #### Afficher les locations
