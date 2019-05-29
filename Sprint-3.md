@@ -1,6 +1,6 @@
 # Points positifs
 ## Commentaires dans le code
-Au lieu que ce soit celui qui a écrit son code qui décide ou placer ses commentaires, c'est un des autres développeur qui va le relire et lui dire ce qu'il a du mal à comprendre dans son code. 
+Au lieu que ce soit celui qui a écrit son code qui décide où placer ses commentaires, c'est un des autres développeur qui va le relire et lui dire ce qu'il a du mal à comprendre dans son code. 
 
 # A améliorer
 ## Git
