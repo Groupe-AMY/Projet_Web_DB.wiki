@@ -25,12 +25,24 @@ C -> M
 activate M
 ref over M : getAllSellerRents()
 
-M -> DB : Demande Id de le location, email du client,\ndate de début de location, statut de la location
+M -> DB : Demande Id de le location, email du client,\ndate de début de location
 activate DB
 DB -> M : Résultat de la requête
 destroy DB
 
-M -> C : Résultat de la fonction
+ref over M : getLastDateRent(id de la location)
+M -> DB : Demande la plus lointaine date de la location
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+ref over M : getrentStatus(id de la location)
+M -> DB : Demande les status des snows de la location
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+M -> C : Résultat de la fonction\ngetAllSellerRents()
 deactivate M
 
 C -> V : Dirige vers la page "Location"
