@@ -24,8 +24,11 @@
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 * [Sprint 3](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-3-retrospective)
-## Support
+## Instance
+* [Mettre à jour le code sur l'instance](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mettre-à-jour-le-code-sur-l'instance)
+## Base de données
 * [Modèle conceptuel de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-conceptuel-de-donn%C3%A9es)
 * [Modèle logique de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-logique-de-donn%C3%A9es)
-* [Architecture du contrôleur](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Architecture-controller)
-* [Mettre à jour le code sur l'instance](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mettre-à-jour-le-code-sur-l'instance)
+* [Différents codage des champs de la base de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Codes-base-de-données)
+## Support
+* [Architecture du contrôleur (MVC)](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Architecture-controller)
