@@ -17,6 +17,10 @@
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_finaliser-une-location)
 #### Afficher les locations
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_afficher-les-locations)
+### Vendeur
+#### IHM
+##### Vue location
+* [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_vendeur_IHM_vue-location)
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 * [Sprint 3](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-3-retrospective)
