@@ -12,3 +12,12 @@ Nous nous sommes rendu compte que la façon dont on utilisait git nous posait pr
  - les professeurs donnent un cours dessus
  - Une vidéo tutoriel
  - Tester sur une copie du dépôt
+
+---
+
+Date : Vendredi, 17 Mai 2019
+
+Personnes présentes :
+- Yannick Baudraz
+- Alexandre fontes
+- Mauro Santos
