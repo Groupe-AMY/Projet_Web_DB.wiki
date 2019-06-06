@@ -4,8 +4,8 @@
 
 ## Panier
 ### Général
-* [Diagramme de flux updateCart()](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/updateCart)
-* [Diagramme de flux cas particuliers](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-du-panier-cas-particulier)
+* [Diagramme de flux - updateCart](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/updateCart)
+* [Diagramme de flux - cas particuliers](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-du-panier-cas-particulier)
 ### Ajouter un élément
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence-du-panier)
 ### Changer un élément
@@ -21,6 +21,8 @@
 #### IHM
 ##### Vue location
 * [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence_vendeur_IHM_vue-location)
+* [Diagramme de flux - getAllSellerRents](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux_getAllSellerRents)
+* [Diagramme de flux - getRentStatus](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-getRentStatus)
 ## Sprint retrospectives
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 * [Sprint 3](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-3-retrospective)
