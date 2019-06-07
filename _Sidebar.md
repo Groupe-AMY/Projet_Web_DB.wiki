@@ -54,8 +54,8 @@
 
 * [Modèle conceptuel de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-conceptuel-de-donn%C3%A9es)
 * [Modèle logique de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mod%C3%A8le-logique-de-donn%C3%A9es)
-
 * [Différents codage des champs de la base de données](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Codes-base-de-données)
+* [Ordre des scripts à exécuter](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Ordre-des-scripts-.sql-à-exécuter)
 
 ## Support
 
