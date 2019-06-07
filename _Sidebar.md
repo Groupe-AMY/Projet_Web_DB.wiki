@@ -41,6 +41,10 @@
 * [Diagramme de flux - getAllSellerRents](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux_getAllSellerRents)
 * [Diagramme de flux - getRentStatus](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-flux-getRentStatus)
 
+##### Gestion des retours
+
+* [Diagramme de séquence](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Diagramme-de-s%C3%A9quence-gestion-des-retours)
+
 ## Sprint retrospectives
 
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
