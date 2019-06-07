@@ -1,0 +1,51 @@
+@startuml Vendeur IHM - Gestion des retours
+
+Actor "Vendeur" as U
+participant "Vue" as V
+participant "Index/Controlleur" as C
+participant "Modèle" as M
+database "Database" as DB
+
+U -> V : Clique sur le lien de la location\ndans la vue du vendeur
+activate V
+
+V -> C : GET qui contient l'action\n"displayOneSellerRent"
+activate C
+ref over C : displayOneSellerRent
+
+note left
+    Snows - Vendeur IHM - Gestion des retours
+    Version : 07.06.2019
+    Autheurs : Yannick Baudraz
+                    Alexandre Fontes
+                    Mauro Santos
+end note
+
+C -> M : ID de la location
+activate M
+ref over M : getOneSellerRent()
+
+M -> DB : Demande l'id de la location, l'email de l'utilisateur\net la date de début de la location
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+M -> C : La location sous forme de tablea
+
+C -> M : ID de la location
+
+ref over M : getSellerRentDetails()
+M -> DB : Demande le code du snow, la quantité de snows,\nla dâte de début de la location, date de remise de l'article,\net le statut de l'article (selon l'id de la loation)
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+M -> C : Résultat de la fonction (censé être le location)
+deactivate M
+
+C -> V : Dirige vers la page\nd'une location précise pour le vendeur
+deactivate C
+
+V -> U : Afficher la location et ses articles\ndans la page "sellerManagerLocation.php"
+
+@enduml

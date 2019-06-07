@@ -1,0 +1,47 @@
+@startuml [titre]
+
+Actor "Vendeur" as U
+participant "Vue" as V
+participant "Index/Controlleur" as C
+participant "Modèle" as M
+database "Database" as DB
+
+U -> V : Clique sur
+activate V
+
+V -> C : GET qui contient l'action [...]
+activate C
+ref over C : [fonction]
+
+note left
+    Snows - [titre]
+    Version : [date]
+    Autheurs : Yannick Baudraz
+                    Alexandre Fontes
+                    Mauro Santos
+end note
+
+C -> M
+activate M
+ref over M : [fonction 1]
+
+M -> DB : [...]
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+ref over M : [fonction 2]
+M -> DB : [...]
+activate DB
+DB -> M : Résultat de la requête
+destroy DB
+
+M -> C : Résultat de la fonction
+deactivate M
+
+C -> V : Dirige vers la page [...]
+deactivate C
+
+V -> U : Afficher [...]\ndans la page "[...].php"
+
+@enduml
