@@ -7,4 +7,4 @@
 
 ![MCD main](https://i.imgur.com/tXtZRrJ.png)
 
-![MCD draw.io](https://i.imgur.com/Y48BCTh.png)
+![MCD draw.io](https://i.imgur.com/jn09Xq1.png)

@@ -2,13 +2,21 @@
 
 *Les diagrammes sont en-dessous du texte.*
 
+*Ne sera mentionné que ce qui a été modifié depuis la base de données de départ.*
+
 ---
 
-## Tables déjà présentes
+## snows
 
-Les tables déjà présentes dans la base de données n'ont pas été modifiées.
+Cette table n'a pas été modifiée.
 
-## Table ***rents***
+## users
+
+Attributs :
+
+* userType : Type d'utilisateur utilisé avec un code numérique. (0 pour client, 1 pour vendeur)
+
+## rents
 
 Attributs :
 
@@ -16,7 +24,7 @@ Attributs :
 * fk_userId : Comme vu dans le MCD il faut connaître l'utilisateur attaché à la location.
 * dateStart : Une date de début qui correspond au jour où la location est validée.
 
-## Table ***rent_details***
+## rent_details
 
 La création de la nouvelle table ***rents*** oblige à créer une table intermédiaire que nous avons nommée ***rent_details***.
 
@@ -28,7 +36,8 @@ Attributs :
 * fk_snowId : Clé primaire, clé étrangère, identifiant du snow.
 * leasingDays : Clé primaire, clé étrangère, nombre de jours de locations.
 * qtySnow : Quantité du snow à louer.
+* status : Statut du snow, peut être 0 (En cours) ou 1 (Rendu).
 
 ![MLD main](https://i.imgur.com/T8PZMb9.png)
 
-![MLD Workbench](https://i.imgur.com/9RLbZWg.png)
+![MLD Workbench](https://i.imgur.com/ZQtvoJ4.png)
