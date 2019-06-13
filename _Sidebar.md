@@ -52,7 +52,7 @@
 
 ## Instance
 
-* [Mettre à jour le code sur l'instance](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Mettre-à-jour-le-code-sur-l'instance)
+* [Commandes utiles](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Commandes-utiles-pour-l'instance)
 
 ## Base de données
 
