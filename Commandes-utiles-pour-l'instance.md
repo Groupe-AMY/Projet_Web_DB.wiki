@@ -12,13 +12,10 @@
 
         git pull
 
-## Arrêter le service mysql
+## Arrêter/Lancer le service mysql
 
       sudo /etc/init.d/mysql stop
-
-## Lancer le service mysql
-
-      sudo /etc/init.d/mysql stop
+      sudo /etc/init.d/mysql start
 
 ## lire le fichier .log des erreurs
 
