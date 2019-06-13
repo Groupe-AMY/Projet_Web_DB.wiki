@@ -22,6 +22,7 @@
 ### Location simple
 
 * [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Rent.php)
+* [Diagramme de flux - saveRent](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/saveRent)
 
 #### Finaliser une location
 
