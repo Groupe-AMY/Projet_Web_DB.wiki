@@ -55,6 +55,7 @@
 * [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Vue-des-locations)
 * [Maquette Affichage du panier](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Affichage-du-panier)
 * [Maquette Gestion des retours](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Gestion-des-retours)
+* [Maquette Affichage d'une réservation](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Affichage-d'une-réservation)
 
 ## Instance
 
