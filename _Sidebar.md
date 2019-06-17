@@ -21,7 +21,6 @@
 
 ### Location simple
 
-* [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Rent.php)
 * [Diagramme de flux - saveRent](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/saveRent)
 
 #### Finaliser une location
@@ -50,6 +49,12 @@
 
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 * [Sprint 3](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-3-retrospective)
+
+## Maquettes
+
+* [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Rent.php)
+* [Maquette Affichage d'une location](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Affichage-d'une-réservation)
+* [Maquette Gestion des retours](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Gestions-des-retours)
 
 ## Instance
 
