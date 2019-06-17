@@ -53,7 +53,7 @@
 ## Maquettes
 
 * [Maquette de la page des locations](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Rent.php)
-* [Maquette Affichage d'une location](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Affichage-d'une-réservation)
+* [Maquette Affichage d'une réservation](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Affichage-d'une-réservation)
 * [Maquette Gestion des retours](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Maquette-Gestions-des-retours)
 
 ## Instance
