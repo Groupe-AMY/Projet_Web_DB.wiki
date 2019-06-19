@@ -1,8 +1,8 @@
 # Points positifs
 ## Bonne organisation 
-* On a pris en compte les jours où on avait quelqu’un absent
-* On a réussi à tout finir et même à faire une Story de plus
-* Celui-là nous a permis de finir avec en avance
+* Nous avons pris en compte les jours où un développeur était absent.
+* Nous avons réussi à tout finir en avance et même à faire une Story en plus.
+
 # A améliorer
 ## Git
-Comme dans les sprints précédents nous avons pas utilisé les branches pour optimiser notre temps de développement.Cependant nous avons trouvé des astuces pour contourner ces problématiques 
+Comme dans les sprints précédents, nous n'avons pas utilisé les branches pour optimiser notre temps de développement. Cependant, nous avons trouvé des astuces pour contourner ces problématiques. 
