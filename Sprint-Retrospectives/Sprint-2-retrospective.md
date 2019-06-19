@@ -19,5 +19,5 @@ Date : Vendredi, 17 Mai 2019
 
 Personnes présentes :
 - Yannick Baudraz
-- Alexandre fontes
+- Alexandre Fontes
 - Mauro Santos
