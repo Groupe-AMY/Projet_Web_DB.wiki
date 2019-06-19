@@ -49,6 +49,7 @@
 
 * [Sprint 2](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-2-retrospective)
 * [Sprint 3](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-3-retrospective)
+* [Sprint 4](https://github.com/Groupe-AMY/Projet_Web_DB/wiki/Sprint-4-retrospective)
 
 ## Maquettes
 
