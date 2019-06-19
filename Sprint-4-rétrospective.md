@@ -5,4 +5,4 @@
 
 # A améliorer
 ## Git
-Comme dans les sprints précédents, nous n'avons pas utilisé les branches pour optimiser notre temps de développement. Cependant, nous avons trouvé des astuces pour contourner ces problématiques. 
+* Comme dans les sprints précédents, nous n'avons pas utilisé les branches pour optimiser notre temps de développement. Cependant, nous avons trouvé des astuces pour contourner ces problématiques. 
